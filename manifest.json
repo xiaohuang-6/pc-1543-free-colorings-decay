@@ -1,0 +1,29 @@
+{
+  "file_count": 22,
+  "files": {
+    "LICENSE": "a5fcc0773384a22d2863f0fee4a49c6b43a36226b3c147291c8cb7ec9814aac4",
+    "README.md": "41563f7bf8cf6b82945fd9e34d24e178960f31029d2307a0e8d14495d53dfdba",
+    "cpp/verify_pc1543.cpp": "3ce12375c33efe3e3284746f2e3189b61c3c71d06e584121d1a885b823aca5d7",
+    "data/audit_report.json": "865171c7f0b8e1eba4c8edf8f0c5ec8c507ec383df71d65049b0b87c2a1aaa5b",
+    "data/cpp_check.json": "1da851b639c2ac18a20e9e84487b8bb6a10ad6ad4c3f596402a00aaec4cee85b",
+    "data/results_t1.json": "1051b850690485a7931a9ad287cd937b9422cbfd2bbbb4997052dd83384f2ae6",
+    "data/results_t2.json": "9bab96e742d603b02693493838108b3adf1f45ea216ca3a8163629ad27dfc828",
+    "data/results_t3.json": "133fdf414a16cf60eadc7e14cb960f1e90d32b5ada9f9fe56377443479a55e68",
+    "data/results_t4.json": "17a326a760b0524d2ba280832088300dd0dffe20cc600b342743dd5913260582",
+    "log.md": "3ca7eba649ea715f947dfa707df320853001c2e952caa89767ac3e35bc822d3d",
+    "proof.md": "e71afc969999f2fe3253a0b0c399a639b00655788d70b85aeb1d6391f1d6eaa8",
+    "scripts/audit_literature.py": "816c8676999732f7164cd63da70f75c67a9f4453ae1321ebe58bb8b967ae0b90",
+    "scripts/build_manifest.py": "fc5f6bf13c258c0d13ac179c5fc2d2817819524c8995ac91bc0f9545c891d613",
+    "scripts/check_md_hygiene.py": "3dac399b05b58e1edfae7d0d2e3fcc3bf61fac7a8814d5834f7acab0221d2838",
+    "scripts/guard.py": "683ac409f13d57f5e84c645a461e862b51196a8a4f56edd125f539e4eea10b36",
+    "scripts/prove_theorem_1.py": "ec1743ffd875b845026e76a9b288d5526a14cac88d0722e555c8481734d5d74c",
+    "scripts/prove_theorem_2.py": "b9bcd29671b8ca9dd61dce69af29bd28925212dd50a13b69671aaf6dcc251c92",
+    "scripts/prove_theorem_3.py": "c84dcd12e31489469926f0fb1c2c3b552723c595813291d674413d2e87184aa8",
+    "scripts/prove_theorem_4.py": "256208c9c14a0f11af71c820295a6b11789701c866c243ce73b6d8ee6eba31d9",
+    "scripts/tamper_tests.py": "bdfe577946b659d1e314a817f91702d3fc242ab17e5b8a9308995e2cf04bb0e5",
+    "trace/events.jsonl": "838a53ff7f5d744b6e26f0a267f7bd66715c19566445428a6ce1b3ad9f51372a",
+    "verify.sh": "163652f7081ca56c84ead602917fc2dfe8a0972b78ef3dd49a66493d4403d700"
+  },
+  "problem": "PC-1543",
+  "schema": "pc-manifest/1"
+}

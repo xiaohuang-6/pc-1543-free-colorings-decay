@@ -1,0 +1,306 @@
+{
+  "all_gap_inequalities_certified_80dps": true,
+  "family_3a_k33_ring": {
+    "Delta": 6,
+    "beta_pcr4713_tf_float": 2.0615528128088303,
+    "beta_t2b_tf_float": 2.110607154906041,
+    "bipartite_for_even_N": true,
+    "decay_base_per_edge": 0.9855381273662481,
+    "decay_rate_per_edge": 0.014567464790453254,
+    "explicit_C_Ar": 4.160167646103808,
+    "explicit_two_point_prefactor": 31.215211915890176,
+    "mu_ind_exact": "9^(1/3)",
+    "mu_ind_float": 2.080083823051904,
+    "q": 7,
+    "representative_counts_N4_r0_to_8": {
+      "0": [
+        1,
+        6,
+        18,
+        18,
+        54,
+        162,
+        162,
+        486,
+        1458
+      ],
+      "1": [
+        1,
+        4,
+        14,
+        18,
+        36,
+        54,
+        162,
+        324,
+        486
+      ],
+      "4": [
+        1,
+        4,
+        14,
+        18,
+        36,
+        54,
+        162,
+        324,
+        486
+      ]
+    },
+    "ring_N3_t0_r0_to_6": [
+      1,
+      6,
+      18,
+      18,
+      54,
+      162,
+      162
+    ],
+    "ring_N4_t0_r0_to_9": [
+      1,
+      6,
+      18,
+      18,
+      54,
+      162,
+      162,
+      486,
+      1458,
+      1458
+    ],
+    "triangle_free": true
+  },
+  "family_3b_hybrid_triangle_rings": {
+    "Delta": 6,
+    "beta_pcr4713_gen_float": 2.0203106449052206,
+    "beta_t2a_gen_float": 2.0785335105354417,
+    "has_triangles": true,
+    "members": [
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": false,
+        "m": 2,
+        "mu_ind": 2.022803391949528,
+        "paths_per_period": "567",
+        "period_len": 9,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9731877699813669,
+        "t2a_decay_rate": 0.02717823496084999
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": false,
+        "m": 3,
+        "mu_ind": 2.0369738984104497,
+        "paths_per_period": "5103",
+        "period_len": 12,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9800053201382903,
+        "t2a_decay_rate": 0.02019727861971371
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": false,
+        "m": 4,
+        "mu_ind": 2.045523807384462,
+        "paths_per_period": "45927",
+        "period_len": 15,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9841187534462816,
+        "t2a_decay_rate": 0.01600870481503194
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": false,
+        "m": 5,
+        "mu_ind": 2.051243674654168,
+        "paths_per_period": "413343",
+        "period_len": 18,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9868706298248502,
+        "t2a_decay_rate": 0.01321632227857743
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": false,
+        "m": 6,
+        "mu_ind": 2.055339084003514,
+        "paths_per_period": "3720087",
+        "period_len": 21,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9888409657990298,
+        "t2a_decay_rate": 0.011221763323967062
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": true,
+        "m": 9,
+        "mu_ind": 2.062731437053297,
+        "paths_per_period": "2711943423",
+        "period_len": 30,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9923974891903119,
+        "t2a_decay_rate": 0.007631557205668405
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": true,
+        "m": 10,
+        "mu_ind": 2.0643029267980224,
+        "paths_per_period": "24407490807",
+        "period_len": 33,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9931535461587274,
+        "t2a_decay_rate": 0.006869998332089901
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": true,
+        "m": 20,
+        "mu_ind": 2.0718026516867516,
+        "paths_per_period": "85103658213398501607",
+        "period_len": 63,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9967617270471834,
+        "t2a_decay_rate": 0.0032435275055256
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": true,
+        "m": 30,
+        "mu_ind": 2.074470388744775,
+        "paths_per_period": "296738107926513424600061032407",
+        "period_len": 93,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9980451978425791,
+        "t2a_decay_rate": 0.001956715276744719
+      }
+    ],
+    "mu_ind_formula": "(9^m * 7)^(1/(3m+3))",
+    "q": 7,
+    "ring_m2_t0_r0_to_10": [
+      1,
+      6,
+      16,
+      18,
+      50,
+      144,
+      144,
+      432,
+      1134,
+      1296,
+      3564
+    ]
+  },
+  "internal_exit_counts": {
+    "K33": {
+      "1": {
+        "to_t0": {
+          "1": 1
+        },
+        "to_t1": {
+          "2": 3
+        }
+      },
+      "2": {
+        "to_t0": {
+          "1": 1
+        },
+        "to_t1": {
+          "2": 3
+        }
+      },
+      "3": {
+        "to_t0": {
+          "1": 1
+        },
+        "to_t1": {
+          "2": 3
+        }
+      },
+      "4": {
+        "to_t0": {
+          "2": 3
+        },
+        "to_t1": {
+          "1": 1
+        }
+      },
+      "5": {
+        "to_t0": {
+          "2": 3
+        },
+        "to_t1": {
+          "1": 1
+        }
+      },
+      "6": {
+        "to_t0": {
+          "2": 3
+        },
+        "to_t1": {
+          "1": 1
+        }
+      }
+    },
+    "T7": {
+      "1": {
+        "to_t0": {
+          "1": 1
+        },
+        "to_t1": {
+          "2": 2,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "2": {
+        "to_t0": {
+          "1": 1
+        },
+        "to_t1": {
+          "2": 2,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "3": {
+        "to_t0": {
+          "1": 1
+        },
+        "to_t1": {
+          "2": 3
+        }
+      },
+      "4": {
+        "to_t0": {
+          "2": 2,
+          "3": 1,
+          "4": 1
+        },
+        "to_t1": {
+          "1": 1
+        }
+      },
+      "5": {
+        "to_t0": {
+          "2": 2,
+          "3": 1,
+          "4": 1
+        },
+        "to_t1": {
+          "1": 1
+        }
+      },
+      "6": {
+        "to_t0": {
+          "2": 3
+        },
+        "to_t1": {
+          "1": 1
+        }
+      }
+    }
+  },
+  "theorem": "T3_explicit_gap_families_delta6_q7"
+}

@@ -1,0 +1,238 @@
+{
+  "deletion_barriers": {
+    "alternating_two_list_eigenvalue_exact": "1+sqrt(2)",
+    "alternating_two_list_eigenvalue_float": 2.414213562373095,
+    "markov_exact_EZ_m1_to_8": [
+      {
+        "E_Z_exact": "3",
+        "m": 1,
+        "ratio": 1.0
+      },
+      {
+        "E_Z_exact": "13/2",
+        "m": 2,
+        "ratio": 2.1666666666666665
+      },
+      {
+        "E_Z_exact": "57/4",
+        "m": 3,
+        "ratio": 2.1923076923076925
+      },
+      {
+        "E_Z_exact": "249/8",
+        "m": 4,
+        "ratio": 2.1842105263157894
+      },
+      {
+        "E_Z_exact": "1089/16",
+        "m": 5,
+        "ratio": 2.1867469879518073
+      },
+      {
+        "E_Z_exact": "4761/32",
+        "m": 6,
+        "ratio": 2.1859504132231407
+      },
+      {
+        "E_Z_exact": "20817/64",
+        "m": 7,
+        "ratio": 2.1862003780718338
+      },
+      {
+        "E_Z_exact": "91017/128",
+        "m": 8,
+        "ratio": 2.1861219195849544
+      }
+    ],
+    "markov_iid_two_list_eigenvalue_80dps": "[2.186140661634507164962652867054732329555",
+    "markov_iid_two_list_eigenvalue_exact": "(3+sqrt(33))/4",
+    "markov_iid_two_list_eigenvalue_float": 2.186140661634507,
+    "tree_asymptotic_ratio_1_over_e": 0.36787944117144233,
+    "tree_table": [
+      {
+        "Delta": 2,
+        "Delta_minus_1": 1,
+        "beats_tree_branching": true,
+        "beta_tree": 2.0,
+        "q": 3,
+        "ratio": 2.0
+      },
+      {
+        "Delta": 3,
+        "Delta_minus_1": 2,
+        "beats_tree_branching": true,
+        "beta_tree": 2.25,
+        "q": 4,
+        "ratio": 1.125
+      },
+      {
+        "Delta": 4,
+        "Delta_minus_1": 3,
+        "beats_tree_branching": false,
+        "beta_tree": 2.56,
+        "q": 5,
+        "ratio": 0.8533333333333334
+      },
+      {
+        "Delta": 5,
+        "Delta_minus_1": 4,
+        "beats_tree_branching": false,
+        "beta_tree": 2.8935185185185186,
+        "q": 6,
+        "ratio": 0.7233796296296297
+      },
+      {
+        "Delta": 6,
+        "Delta_minus_1": 5,
+        "beats_tree_branching": false,
+        "beta_tree": 3.2386505622657227,
+        "q": 7,
+        "ratio": 0.6477301124531445
+      },
+      {
+        "Delta": 8,
+        "Delta_minus_1": 7,
+        "beats_tree_branching": false,
+        "beta_tree": 3.946161474180577,
+        "q": 9,
+        "ratio": 0.5637373534543682
+      },
+      {
+        "Delta": 10,
+        "Delta_minus_1": 9,
+        "beats_tree_branching": false,
+        "beta_tree": 4.665073802097334,
+        "q": 11,
+        "ratio": 0.5183415335663705
+      },
+      {
+        "Delta": 20,
+        "Delta_minus_1": 19,
+        "beats_tree_branching": false,
+        "beta_tree": 8.310413097349665,
+        "q": 21,
+        "ratio": 0.43739016301840344
+      },
+      {
+        "Delta": 50,
+        "Delta_minus_1": 49,
+        "beats_tree_branching": false,
+        "beta_tree": 19.326880428244554,
+        "q": 51,
+        "ratio": 0.3944261311886644
+      },
+      {
+        "Delta": 100,
+        "Delta_minus_1": 99,
+        "beats_tree_branching": false,
+        "beta_tree": 37.714240769693454,
+        "q": 101,
+        "ratio": 0.3809519269666006
+      }
+    ],
+    "tree_uniform_ratio_bound_Delta_ge4": "64/75"
+  },
+  "delta2_exact": {
+    "asymptotic_ratio_cycle_over_path": 2,
+    "closed_form_rho_C2r": "2*(-1)**r*((-1)**r + 2**(r + 1))/(3*(2**(2*r) + 2))",
+    "closed_form_rho_Pn": "2*(-1/2)**r/3",
+    "table_r1_to_r12": [
+      {
+        "eps_r_exact": "1/3",
+        "eps_r_float": 0.3333333333333333,
+        "path_abs_rho_exact": "1/3",
+        "r": 1,
+        "ratio_eps_over_path": 1.0
+      },
+      {
+        "eps_r_exact": "1/3",
+        "eps_r_float": 0.3333333333333333,
+        "path_abs_rho_exact": "1/6",
+        "r": 2,
+        "ratio_eps_over_path": 2.0
+      },
+      {
+        "eps_r_exact": "5/33",
+        "eps_r_float": 0.15151515151515152,
+        "path_abs_rho_exact": "1/12",
+        "r": 3,
+        "ratio_eps_over_path": 1.8181818181818181
+      },
+      {
+        "eps_r_exact": "11/129",
+        "eps_r_float": 0.08527131782945736,
+        "path_abs_rho_exact": "1/24",
+        "r": 4,
+        "ratio_eps_over_path": 2.046511627906977
+      },
+      {
+        "eps_r_exact": "7/171",
+        "eps_r_float": 0.04093567251461988,
+        "path_abs_rho_exact": "1/48",
+        "r": 5,
+        "ratio_eps_over_path": 1.9649122807017543
+      },
+      {
+        "eps_r_exact": "43/2049",
+        "eps_r_float": 0.020985846754514398,
+        "path_abs_rho_exact": "1/96",
+        "r": 6,
+        "ratio_eps_over_path": 2.014641288433382
+      },
+      {
+        "eps_r_exact": "85/8193",
+        "eps_r_float": 0.01037471011839375,
+        "path_abs_rho_exact": "1/192",
+        "r": 7,
+        "ratio_eps_over_path": 1.9919443427316001
+      },
+      {
+        "eps_r_exact": "19/3641",
+        "eps_r_float": 0.005218346608074705,
+        "path_abs_rho_exact": "1/384",
+        "r": 8,
+        "ratio_eps_over_path": 2.0038450975006867
+      },
+      {
+        "eps_r_exact": "341/131073",
+        "eps_r_float": 0.0026016036864953116,
+        "path_abs_rho_exact": "1/768",
+        "r": 9,
+        "ratio_eps_over_path": 1.9980316312283994
+      },
+      {
+        "eps_r_exact": "683/524289",
+        "eps_r_float": 0.0013027166314761515,
+        "path_abs_rho_exact": "1/1536",
+        "r": 10,
+        "ratio_eps_over_path": 2.0009727459473687
+      },
+      {
+        "eps_r_exact": "455/699051",
+        "eps_r_float": 0.0006508824105823466,
+        "path_abs_rho_exact": "1/3072",
+        "r": 11,
+        "ratio_eps_over_path": 1.9995107653089688
+      },
+      {
+        "eps_r_exact": "2731/8388609",
+        "eps_r_float": 0.000325560530953344,
+        "path_abs_rho_exact": "1/6144",
+        "r": 12,
+        "ratio_eps_over_path": 2.0002439021773455
+      }
+    ],
+    "verified_bruteforce_cycles": "C_3..C_9"
+  },
+  "frozen_z5_torus": {
+    "Delta": 4,
+    "coloring": "f(x,y) = x + 2y (mod 5)",
+    "frozen_single_site_vertices": 25,
+    "graph": "Z_5^2_torus",
+    "is_proper": true,
+    "n": 25,
+    "q": 5,
+    "valid_adjacent_pair_swaps": 50
+  },
+  "theorem": "T4_delta2_exact_and_deletion_barriers_and_frozen_audit"
+}

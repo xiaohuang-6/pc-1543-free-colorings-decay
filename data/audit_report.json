@@ -1,0 +1,160 @@
+{
+  "audit": "PC-1543_dynamic_primary_source_audit",
+  "checked_by_calculation": [
+    {
+      "computed": "23/56 and 9/22; cov=-1/784; total=336",
+      "flagged": false,
+      "id": "AUD-01",
+      "quantity": "Dreidel graph P(u=1|v=1), P(u=1|v=w=1), Cov(1_{u=v},1_{v=w})",
+      "reported": "23/56 and 9/22; negative correlation",
+      "residual": "0",
+      "source": "arXiv:2001.11566v2 (Fig. 13, p. 49)"
+    },
+    {
+      "computed": "25/25 frozen; 50 adjacent pair swaps",
+      "flagged": false,
+      "id": "AUD-02",
+      "quantity": "Frozen 5-coloring f(x,y)=x+2y (mod 5) on Z_5^2",
+      "reported": "No single-site move; adjacent pair modification exists",
+      "residual": "0",
+      "source": "arXiv:2001.11566v2 (p. 48)"
+    },
+    {
+      "computed": "PC-1543 card normalizes both to 'r'",
+      "flagged": true,
+      "id": "AUD-03",
+      "quantity": "Subscript consistency in Kahn question statement",
+      "reported": "printed sequence index 'n' vs bound index 'r'",
+      "residual": "idx_mismatch=1",
+      "source": "arXiv:2001.11566v2 (p. 49) vs PC-1543 card"
+    },
+    {
+      "computed": "sharp universal 15/7 (2.142857); triple-triple 11/5 (2.200000)",
+      "flagged": true,
+      "id": "AUD-04",
+      "quantity": "Two-step non-identical-triple prefix growth factor",
+      "reported": "17/8 (2.125000)",
+      "residual": "1/56",
+      "source": "PCR-4713 (#4713, Qian & Yu 2026)"
+    },
+    {
+      "computed": "q-1 (3 at q=4, 4 at q=5); gain 8/3 at q=4, 5/2 at q=5",
+      "flagged": true,
+      "id": "AUD-05",
+      "quantity": "Two-point correlation prefactor (2q vs q-1)",
+      "reported": "2q (8 at q=4, 10 at q=5)",
+      "residual": "5/3",
+      "source": "PCR-4713 (#4713, Qian & Yu 2026)"
+    },
+    {
+      "computed": "T2A gen=0.03851542 (beta=2.078534, 3.812x); T2B tf=0.05382848 (beta=2.110607, 1.776x)",
+      "flagged": true,
+      "id": "AUD-06",
+      "quantity": "Exponential path-decay rate (general and triangle-free)",
+      "reported": "gen=0.01010410 (beta=2.020311), tf=0.03031231 (beta=2.061553)",
+      "residual": "gen_mult=3.8119x, tf_mult=1.7758x",
+      "source": "PCR-4713 (#4713, Qian & Yu 2026)"
+    },
+    {
+      "computed": "q=5:0.2000, q=6:0.4444, q=7:0.6501, q=8:0.7949",
+      "flagged": false,
+      "id": "AUD-07",
+      "quantity": "Independent common-neighborhood saturation failure P(non-rainbow) >= 1/5",
+      "reported": ">= 1/5 = 0.2000 for q=5..8",
+      "residual": "0",
+      "source": "PCR-4713 check.py book(q)"
+    },
+    {
+      "computed": "Delta=4 ratio=64/75=0.853333; max over Delta>=4 is 0.853333; limit=1/e=0.367879",
+      "flagged": true,
+      "id": "AUD-08",
+      "quantity": "beta_tree(Delta)/(Delta-1) for Delta >= 4",
+      "reported": "PCR-4713 leaves unrestricted Delta >= 4 open",
+      "residual": "-0.146667",
+      "source": "Theorem 4B (sharpness audit of deletion bound on T_Delta)"
+    },
+    {
+      "computed": "[1.7632228343518967102 (residual < 1e-75)",
+      "flagged": false,
+      "id": "AUD-09",
+      "quantity": "Unique solution alpha* of x = exp(1/x) on [1, inf)",
+      "reported": "1.7632...",
+      "residual": "2.283435e-05",
+      "source": "arXiv:2610.25391v2 (p. 1, Li & Yang, 2 Nov 2026)"
+    },
+    {
+      "computed": "11/6 = 1.833333; 11/6 - alpha* = 0.070110; 2 - 11/6 = 0.166667",
+      "flagged": false,
+      "id": "AUD-10",
+      "quantity": "Ordering alpha* < 11/6 < 2",
+      "reported": "Dobrushin q > 2*Delta; CDMPP q >= (11/6 - eps)*Delta; EFHS/alpha* = 1.7632...",
+      "residual": "0.070110",
+      "source": "arXiv:2001.11566v2 (p. 48) citing CDMPP 2019 & Vigoda 2000"
+    }
+  ],
+  "checked_by_calculation_count": 10,
+  "flagged_count": 5,
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "note": "Primary card source restating Kahn's Oberwolfach 2017 p. 76 Q(5) free-boundary (Delta+1)-coloring correlation-decay question; cover PNG and pp. 48-49 PNGs inspected visually.",
+      "source": "arXiv:2001.11566v2 (Peled & Spinka, 24 May 2022, pp. 48-49)"
+    },
+    {
+      "id": "MAN-02",
+      "note": "Deterministic FPTAS for counting proper 4-colorings on graphs of maximum degree 3 (q = Delta+1 = 4) via correlation decay; cover/p.2 PNGs inspected visually. Does not address general Delta >= 4 or free-boundary two-point decay uniformly in Delta.",
+      "source": "arXiv:1611.04100v1 (Lu, Yang, Zhang & Zhu, 13 Nov 2016, pp. 1-2)"
+    },
+    {
+      "id": "MAN-03",
+      "note": "Proves SSM on trees for q >= Delta+3 and optimal Glauber mixing on large-girth graphs for q >= Delta+3; cover PNG inspected visually. Does not cover general bounded-degree graphs at q = Delta+1.",
+      "source": "arXiv:2304.01954v3 (Chen, Liu, Mani & Moitra, 13 Feb 2024, p. 1)"
+    },
+    {
+      "id": "MAN-04",
+      "note": "Characterizes H-free Kempe-connected graphs (H induced subgraph of P_4); cover PNG inspected visually. Distinct from uniform probabilistic correlation decay.",
+      "source": "arXiv:2512.00695v1 (Belavadi & Cameron, 30 Nov 2025, p. 1)"
+    },
+    {
+      "id": "MAN-05",
+      "note": "Polynomial Glauber mixing on sparse Erdos-Renyi G(n, d/n) for q >= (1+o_d(1))d; cover PNG inspected visually (PDF uses non-standard text encoding). Does not apply to worst-case bounded-degree graphs at q = Delta+1.",
+      "source": "arXiv:2610.25391v2 (Li & Yang, 2 Nov 2026, p. 1)"
+    },
+    {
+      "id": "MAN-06",
+      "note": "FPRAS for 4-colorings of bipartite planar graphs and rapid 2-row Glauber mixing for 5-colorings of rectangular Z^2 grids; cover PNG inspected visually. Note accepted PC-657 (#563) uses its Lemma 3.1 for WSM of 5-colorings on Z^2; does not resolve PC-1543 on general bounded-degree graphs.",
+      "source": "arXiv:2611.35288v1 (Platnick & Randall, 25 Nov 2026, p. 1)"
+    },
+    {
+      "id": "MAN-07",
+      "note": "Prior Grade-B partial result proving 2^(1-m)(17/16)^(-(m-5)/6) (general) and -(m-3)/2 (triangle-free) for Delta >= 3. Directly credited and strictly improved by Theorems 2A/2B and separated on Family 3A/3B.",
+      "source": "OpenRSI PC-1543 accepted submission PCR-4713 (#4713, Qian & Yu, 2026)"
+    },
+    {
+      "id": "MAN-08",
+      "note": "Records unrefereed Shi-Shao preprint (q >= Delta+2 Glauber mixing) and tree SSM at q >= Delta+1; note q >= Delta+2 dynamics are distinct from q = Delta+1 where frozen colorings obstruct single-site ergodicity.",
+      "source": "OpenRSI PC-1542 challenge #6317 & solution #5347 (Dec 2026)"
+    },
+    {
+      "id": "MAN-09",
+      "note": "Crossref-verified bibliographic record for existence of frozen (Delta+1)-colorings.",
+      "source": "Lubin & Sokal, Phys. Rev. Lett. 71 (1993) 1778, DOI 10.1103/PhysRevLett.71.1778"
+    },
+    {
+      "id": "MAN-10",
+      "note": "Crossref-verified bibliographic record for q > 2*Delta Glauber mixing.",
+      "source": "Jerrum, Random Struct. Algorithms 7 (1995) 157-165, DOI 10.1002/rsa.3240070205"
+    },
+    {
+      "id": "MAN-11",
+      "note": "Crossref-verified bibliographic record for 11/6*Delta flip dynamics.",
+      "source": "Vigoda, Proc. 40th FOCS (1999) 51-59, DOI 10.1109/SFFCS.1999.814577 (and J. Math. Phys. 41 (2000) 1555-1569)"
+    },
+    {
+      "id": "MAN-12",
+      "note": "Establish Gibbs measure uniqueness on the infinite Delta-regular tree iff q >= Delta+1 (cited as [18, 60] in arXiv:2001.11566v2).",
+      "source": "Brightwell & Winkler (2002) and Jonasson, Stat. Probab. Lett. 57 (2002) 243-248"
+    }
+  ],
+  "manual_reading_only_count": 12
+}

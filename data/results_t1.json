@@ -1,0 +1,407 @@
+{
+  "all_exact_identities_zero_residual": true,
+  "arb_check": {
+    "k2_identity_q2_to_q8": "exact_zero_residual"
+  },
+  "graphs": [
+    {
+      "bipartite": true,
+      "m": 4,
+      "max_deg": 2,
+      "n": 5,
+      "name": "P_5",
+      "pairs": [
+        {
+          "chi2_joint_exact": "1/8",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/6",
+          "p_even_conn_cond": "1/4",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            2
+          ],
+          "rho_exact": "1/6",
+          "rho_float": 0.16666666666666666,
+          "same_bipartite_side": true
+        },
+        {
+          "chi2_joint_exact": "1/32",
+          "dist": 3,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/12",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/8",
+          "pair": [
+            0,
+            3
+          ],
+          "rho_exact": "-1/12",
+          "rho_float": -0.08333333333333333,
+          "same_bipartite_side": false
+        },
+        {
+          "chi2_joint_exact": "1/128",
+          "dist": 4,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/24",
+          "p_even_conn_cond": "1/16",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            4
+          ],
+          "rho_exact": "1/24",
+          "rho_float": 0.041666666666666664,
+          "same_bipartite_side": true
+        }
+      ],
+      "q": 3,
+      "total_colorings": 48
+    },
+    {
+      "bipartite": true,
+      "m": 6,
+      "max_deg": 2,
+      "n": 6,
+      "name": "C_6",
+      "pairs": [
+        {
+          "chi2_joint_exact": "1/2",
+          "dist": 1,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/3",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/2",
+          "pair": [
+            0,
+            1
+          ],
+          "rho_exact": "-1/3",
+          "rho_float": -0.3333333333333333,
+          "same_bipartite_side": false
+        },
+        {
+          "chi2_joint_exact": "49/242",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "7/33",
+          "p_even_conn_cond": "7/22",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            2
+          ],
+          "rho_exact": "7/33",
+          "rho_float": 0.21212121212121213,
+          "same_bipartite_side": true
+        },
+        {
+          "chi2_joint_exact": "25/242",
+          "dist": 3,
+          "identity_residual": "0",
+          "kempe_bound_exact": "5/33",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "5/22",
+          "pair": [
+            0,
+            3
+          ],
+          "rho_exact": "-5/33",
+          "rho_float": -0.15151515151515152,
+          "same_bipartite_side": false
+        }
+      ],
+      "q": 3,
+      "total_colorings": 66
+    },
+    {
+      "bipartite": false,
+      "m": 5,
+      "max_deg": 2,
+      "n": 5,
+      "name": "C_5",
+      "pairs": [
+        {
+          "chi2_joint_exact": "1/2",
+          "dist": 1,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/3",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/2",
+          "pair": [
+            0,
+            1
+          ],
+          "rho_exact": "-1/3",
+          "rho_float": -0.3333333333333333,
+          "same_bipartite_side": null
+        },
+        {
+          "chi2_joint_exact": "1/50",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/5",
+          "p_even_conn_cond": "1/5",
+          "p_odd_conn_cond": "1/10",
+          "pair": [
+            0,
+            2
+          ],
+          "rho_exact": "1/15",
+          "rho_float": 0.06666666666666667,
+          "same_bipartite_side": null
+        }
+      ],
+      "q": 3,
+      "total_colorings": 30
+    },
+    {
+      "bipartite": false,
+      "m": 6,
+      "max_deg": 3,
+      "n": 4,
+      "name": "K_4",
+      "pairs": [
+        {
+          "chi2_joint_exact": "1/3",
+          "dist": 1,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/4",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/3",
+          "pair": [
+            0,
+            1
+          ],
+          "rho_exact": "-1/4",
+          "rho_float": -0.25,
+          "same_bipartite_side": null
+        }
+      ],
+      "q": 4,
+      "total_colorings": 24
+    },
+    {
+      "bipartite": true,
+      "m": 9,
+      "max_deg": 3,
+      "n": 6,
+      "name": "K_3_3",
+      "pairs": [
+        {
+          "chi2_joint_exact": "363/1225",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "33/140",
+          "p_even_conn_cond": "11/35",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            1
+          ],
+          "rho_exact": "33/140",
+          "rho_float": 0.2357142857142857,
+          "same_bipartite_side": true
+        },
+        {
+          "chi2_joint_exact": "1/3",
+          "dist": 1,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/4",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/3",
+          "pair": [
+            0,
+            3
+          ],
+          "rho_exact": "-1/4",
+          "rho_float": -0.25,
+          "same_bipartite_side": false
+        }
+      ],
+      "q": 4,
+      "total_colorings": 420
+    },
+    {
+      "bipartite": false,
+      "m": 12,
+      "max_deg": 3,
+      "n": 8,
+      "name": "diamond_chain_8",
+      "pairs": [
+        {
+          "chi2_joint_exact": "64/147",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "2/7",
+          "p_even_conn_cond": "8/21",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            3
+          ],
+          "rho_exact": "2/7",
+          "rho_float": 0.2857142857142857,
+          "same_bipartite_side": null
+        },
+        {
+          "chi2_joint_exact": "16/147",
+          "dist": 3,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/7",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "4/21",
+          "pair": [
+            0,
+            4
+          ],
+          "rho_exact": "-1/7",
+          "rho_float": -0.14285714285714285,
+          "same_bipartite_side": null
+        },
+        {
+          "chi2_joint_exact": "1/3",
+          "dist": 1,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/4",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/3",
+          "pair": [
+            0,
+            7
+          ],
+          "rho_exact": "-1/4",
+          "rho_float": -0.25,
+          "same_bipartite_side": null
+        }
+      ],
+      "q": 4,
+      "total_colorings": 1344
+    },
+    {
+      "bipartite": true,
+      "m": 12,
+      "max_deg": 3,
+      "n": 8,
+      "name": "cube_Q3",
+      "pairs": [
+        {
+          "chi2_joint_exact": "1/3",
+          "dist": 1,
+          "identity_residual": "0",
+          "kempe_bound_exact": "1/4",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "1/3",
+          "pair": [
+            0,
+            1
+          ],
+          "rho_exact": "-1/4",
+          "rho_float": -0.25,
+          "same_bipartite_side": false
+        },
+        {
+          "chi2_joint_exact": "30625/146523",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "175/884",
+          "p_even_conn_cond": "175/663",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            3
+          ],
+          "rho_exact": "175/884",
+          "rho_float": 0.19796380090497737,
+          "same_bipartite_side": true
+        },
+        {
+          "chi2_joint_exact": "17689/146523",
+          "dist": 3,
+          "identity_residual": "0",
+          "kempe_bound_exact": "133/884",
+          "p_even_conn_cond": "0",
+          "p_odd_conn_cond": "133/663",
+          "pair": [
+            0,
+            7
+          ],
+          "rho_exact": "-133/884",
+          "rho_float": -0.1504524886877828,
+          "same_bipartite_side": false
+        }
+      ],
+      "q": 4,
+      "total_colorings": 2652
+    },
+    {
+      "bipartite": true,
+      "m": 11,
+      "max_deg": 3,
+      "n": 9,
+      "name": "dreidel_9",
+      "pairs": [
+        {
+          "chi2_joint_exact": "169/6272",
+          "dist": 4,
+          "identity_residual": "0",
+          "kempe_bound_exact": "13/168",
+          "p_even_conn_cond": "13/112",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            6
+          ],
+          "rho_exact": "13/168",
+          "rho_float": 0.07738095238095238,
+          "same_bipartite_side": true
+        },
+        {
+          "chi2_joint_exact": "361/392",
+          "dist": 2,
+          "identity_residual": "0",
+          "kempe_bound_exact": "19/42",
+          "p_even_conn_cond": "19/28",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            6,
+            8
+          ],
+          "rho_exact": "19/42",
+          "rho_float": 0.4523809523809524,
+          "same_bipartite_side": true
+        },
+        {
+          "chi2_joint_exact": "169/6272",
+          "dist": 4,
+          "identity_residual": "0",
+          "kempe_bound_exact": "13/168",
+          "p_even_conn_cond": "13/112",
+          "p_odd_conn_cond": "0",
+          "pair": [
+            0,
+            8
+          ],
+          "rho_exact": "13/168",
+          "rho_float": 0.07738095238095238,
+          "same_bipartite_side": true
+        }
+      ],
+      "q": 3,
+      "total_colorings": 336
+    }
+  ],
+  "sympy": {
+    "chi2_joint": "q**2*rho**2/(q - 1)",
+    "cov_scalar_prefactor": "rho/(q-1)",
+    "kempe_lhs_factor": "q/(q - 1)",
+    "prefactor_gain_over_pcr4713_formula": "2*q/(q - 1)",
+    "prefactor_gain_q4": "8/3",
+    "prefactor_gain_q5": "5/2",
+    "tv_cond_over_abs_rho": "rho",
+    "tv_joint_over_abs_rho": "rho"
+  },
+  "theorem": "T1_exact_signed_kempe_identity_and_tv_equivalence"
+}
