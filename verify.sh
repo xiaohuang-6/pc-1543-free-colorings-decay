@@ -16,7 +16,7 @@ for arg in "$@"; do
 done
 
 export PYTHONDONTWRITEBYTECODE=1
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 FLINT_NUM_THREADS=1
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO_ROOT"
@@ -79,7 +79,7 @@ assert cpp["kempe_zero_residual_counts"]["dreidel_9"] == 336
 print(f"CROSS-CHECK PASS: max_err={max_err:.3e} (< 1e-13)")
 EOF
 
-# 4. Run 33 adversarial tamper tests
+# 4. Run 34 adversarial tamper tests
 python3 scripts/tamper_tests.py
 
 # 5. Check markdown hygiene & leak scan

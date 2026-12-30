@@ -75,6 +75,9 @@
     "beta_pcr4713_gen_float": 2.0203106449052206,
     "beta_t2a_gen_float": 2.0785335105354417,
     "has_triangles": true,
+    "m112_exceeds_beta_gen": true,
+    "m_crit_80dps": "[111.3558936360575466335271138069027061856",
+    "m_crit_float": 111.35589363605754,
     "members": [
       {
         "exceeds_pcr4713_gen": true,
@@ -174,10 +177,24 @@
         "strictly_below_t2a_gen": true,
         "t2a_decay_base": 0.9980451978425791,
         "t2a_decay_rate": 0.001956715276744719
+      },
+      {
+        "exceeds_pcr4713_gen": true,
+        "exceeds_pcr4713_tf": true,
+        "m": 111,
+        "mu_ind": 2.078528586070778,
+        "paths_per_period": "58346738925286623270475955275544379902211654490451363260594531959413490337766377581880286470841244863989263",
+        "period_len": 336,
+        "strictly_below_t2a_gen": true,
+        "t2a_decay_base": 0.9999976307985228,
+        "t2a_decay_rate": 2.36920428375602e-06
       }
     ],
     "mu_ind_formula": "(9^m * 7)^(1/(3m+3))",
+    "mu_m111_float": 2.078528586070778,
+    "mu_m112_float": 2.078542344128934,
     "q": 7,
+    "ratio_beta12_over_9pow4": "54188/54675",
     "ring_m2_t0_r0_to_10": [
       1,
       6,
@@ -190,6 +207,14 @@
       1134,
       1296,
       3564
+    ],
+    "valid_m_above_pcr4713_tf_range": [
+      9,
+      111
+    ],
+    "valid_m_range": [
+      2,
+      111
     ]
   },
   "internal_exit_counts": {

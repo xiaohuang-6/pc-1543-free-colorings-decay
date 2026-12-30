@@ -29,7 +29,7 @@ Full self-contained mathematical proofs are in [`proof.md`](proof.md). Chronolog
 - `scripts/prove_theorem_4.py` — Exact $\Delta = 2$ cycle formula (brute-force verified on $C_3\dots C_9$), exact tree barrier proof, exact 2-state Markov list ceiling $(3+\sqrt{33})/4$, and frozen $\mathbb{Z}_5^2$ 5-coloring audit.
 - `scripts/audit_literature.py` — Dynamic primary-source printed-PDF & prior-submission audit (`10` `checked_by_calculation` entries with zero hardcoded booleans, `12` `manual_reading_only` entries).
 - `cpp/verify_pc1543.cpp` — Zero-dependency ISO C++17 verifier (`-std=c++17 -O2 -Wall -Wextra -Werror`) cross-checking Kempe identities, dipole rings, prefix triples, constants, $C_4 \times \mathbb{Z}$ finite-$r$ induced-path counts, and seeded Wang–Swendsen–Kotecky MC on $\mathbb{Z}_5^2$.
-- `scripts/tamper_tests.py` — `33` adversarial math, inequality, guard, Markdown, and manifest tamper tests.
+- `scripts/tamper_tests.py` — `34` adversarial math, inequality, guard, Markdown, and manifest tamper tests.
 - `scripts/check_md_hygiene.py` — Math delimiter balance, header structure, and secret/path leak scanner.
 - `scripts/build_manifest.py` — Deterministic SHA-256 `manifest.json` builder and verifier.
 - `data/` — Deterministic JSON outputs produced by the scripts and C++17 verifier.

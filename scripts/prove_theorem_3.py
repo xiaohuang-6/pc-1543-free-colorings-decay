@@ -6,11 +6,12 @@ prove uniform exponential free two-point decay:
       mu_ind = 9^(1/3) = 3^(2/3) ~= 2.0800838231
       PCR-4713 tf (2.0615528128) < mu_ind < Theorem 2B (2.1106071549).
 
-  Family 3B (contains triangles, for every integer m >= 2): cyclic chain of
+  Family 3B (contains triangles, for integers 2 <= m <= 111): cyclic chain of
       period (m copies of K_{3,3}-dipole + 1 copy of T_7 triangle block).
-      mu_ind(m) = (9^m * 7)^(1/(3m+3)).
-      For every m >= 2, PCR-4713 gen (2.0203106449) < mu_ind(m) < Theorem 2A (2.0785335105).
-      For m >= 9, mu_ind(m) even exceeds PCR-4713's triangle-free ceiling 2.0615528128!
+      mu_ind(m) = (9^m * 7)^(1/(3m+3)) -> 9^(1/3) ~= 2.0800838231 > beta_gen.
+      For every 2 <= m <= 111, PCR-4713 gen (2.0203106449) < mu_ind(m) < Theorem 2A (2.0785335105);
+      for m >= 112, mu_ind(m) > beta_gen (threshold m* ~= 111.355894).
+      For 9 <= m <= 111, mu_ind(m) even exceeds PCR-4713's triangle-free ceiling 2.0615528128!
 
 Also verifies exact rooted induced-path count bounds from EVERY vertex role in the
 block, plus finite-r convergence diagnostics for C_4 x Z and square-grid strips.
@@ -222,9 +223,27 @@ def main() -> None:
     decay_rate_k33 = (beta_tf / mu_k33).log()
     decay_base_k33 = mu_k33 / beta_tf
 
+    # Exact closed-form upper threshold for mu_ind(m) < beta_gen:
+    #   (7/9)^4 < (beta_gen^12 / 9^4)^(m+1) = (54188/54675)^(m+1)
+    r_exact = F(4096 * 40641, 25600 * 6561)
+    assert r_exact == F(54188, 54675)
+    lhs_exact = F(7, 9) ** 4
+    m_crit = arb_frac(lhs_exact).log() / arb_frac(r_exact).log() - flint.arb(1)
+    assert m_crit.lower() > flint.arb(111) and m_crit.upper() < flint.arb(112)
+    # Boundary checks: m=1 below PCR_gen, m=8 below PCR_tf < m=9, m=111 below beta_gen < m=112!
+    mu_m1 = (flint.arb(9 * 7)) ** arb_frac(F(1, 6))
+    mu_m8 = (flint.arb(9**8 * 7)) ** arb_frac(F(1, 27))
+    mu_m9 = (flint.arb(9**9 * 7)) ** arb_frac(F(1, 30))
+    mu_m111 = (flint.arb(9**111 * 7)) ** arb_frac(F(1, 336))
+    mu_m112 = (flint.arb(9**112 * 7)) ** arb_frac(F(1, 339))
+    assert (beta_pcr_gen - mu_m1).lower() > 0
+    assert (beta_pcr_tf - mu_m8).lower() > 0 and (mu_m9 - beta_pcr_tf).lower() > 0
+    assert (beta_gen - mu_m111).lower() > 0 and (mu_m112 - beta_gen).lower() > 0
+    assert (r_exact**112) > lhs_exact and (r_exact**113) < lhs_exact
+
     # Hybrid family m K_{3,3} + 1 T_7 (period 3(m+1), Delta=6, q=7, contains triangles):
     hybrids = []
-    for m in (2, 3, 4, 5, 6, 9, 10, 20, 30):
+    for m in (2, 3, 4, 5, 6, 9, 10, 20, 30, 111):
         mu_m = (flint.arb(9**m * 7)) ** arb_frac(F(1, 3 * m + 3))
         assert (mu_m - beta_pcr_gen).lower() > 0
         assert (beta_gen - mu_m).lower() > 0
@@ -336,6 +355,14 @@ def main() -> None:
             "q": 7,
             "has_triangles": True,
             "mu_ind_formula": "(9^m * 7)^(1/(3m+3))",
+            "ratio_beta12_over_9pow4": f"{r_exact.numerator}/{r_exact.denominator}",
+            "m_crit_80dps": str(m_crit)[:42],
+            "m_crit_float": float(m_crit.mid()),
+            "valid_m_range": [2, 111],
+            "valid_m_above_pcr4713_tf_range": [9, 111],
+            "mu_m111_float": float(mu_m111.mid()),
+            "mu_m112_float": float(mu_m112.mid()),
+            "m112_exceeds_beta_gen": bool((mu_m112 - beta_gen).lower() > 0),
             "beta_pcr4713_gen_float": float(beta_pcr_gen.mid()),
             "beta_t2a_gen_float": float(beta_gen.mid()),
             "ring_m2_t0_r0_to_10": ring_hyb["counts_from_t0"],

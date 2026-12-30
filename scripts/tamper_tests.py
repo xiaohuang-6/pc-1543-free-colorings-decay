@@ -172,6 +172,12 @@ def main() -> None:
         (9 * 7) ** (1.0 / 6.0) > t3["family_3b_hybrid_triangle_rings"]["beta_pcr4713_gen_float"]
     ))
 
+    # 23b. T3 hybrid m=112 wrongly marked as strictly below beta_gen
+    check("T3_hybrid_m112_exceeds_beta_gen", lambda: _assert(
+        t3["family_3b_hybrid_triangle_rings"]["mu_m112_float"]
+        < t3["family_3b_hybrid_triangle_rings"]["beta_t2a_gen_float"]
+    ))
+
     # 24. T3 K33 ring N=4 count r=9 tampered
     check("T3_k33_count_r9_tamper", lambda: _assert(
         t3["family_3a_k33_ring"]["ring_N4_t0_r0_to_9"][9] == 1459
@@ -241,7 +247,7 @@ def main() -> None:
         check_math_balance("Unbalanced $x + y formula", "unbal.md")
     check("MD_unbalanced_dollar", tamper_md_unbalanced)
 
-    assert passed == 33, passed
+    assert passed == 34, passed
     print(f"TAMPER TESTS PASS: {passed}/{passed} adversarial tampers rejected.")
 
 
